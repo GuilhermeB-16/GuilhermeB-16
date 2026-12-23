@@ -7,21 +7,21 @@
   <a href="mailto:oliveiragabriela869@gmail.com"><img src="https://img.shields.io/badge/Gmail-contato-1E6FD9?style=for-the-badge&labelColor=0D1117&color=1E6FD9&logoColor=22D3EE&logo=gmail" alt="Gmail"></a>
 </p>
 
-## 🚀 Sobre mim
+## SOBRE MIM
 
-Sou desenvolvedor back-end com foco em **Cloud e DevOps**. Gosto de entender o caminho completo de um software, **da arquitetura ao deploy**.
+Sou formado em Análise e Desenvolvimento de Sistemas pela UNIP e certificado AWS Certified Cloud Practitioner. Atuo com foco em desenvolvimento back-end e venho aprofundando meus estudos em DevOps, com interesse em como uma aplicação é construída, entregue e mantida em nuvem.**.
 
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas** pela UNIP
-- 🏅 Certificado **AWS Certified Cloud Practitioner**
-- 🌱 Em aprendizado contínuo sobre back-end, nuvem e automação
+- Formado em **Análise e Desenvolvimento de Sistemas** pela UNIP
+- Certificado **AWS Certified Cloud Practitioner**
+- Em aprendizado contínuo sobre back-end, nuvem e automação
 
-## 🛠️ Stack
+## STACK
 
 <p align="center">
   <img width="100%" src="stack.svg" alt="Python, JavaScript, Node.js, PostgreSQL, AWS, Docker, Terraform e Git">
 </p>
 
-## 🐍 Minhas contribuições
+## MINHAS CONTRIBUIÇÕES
 
 <p align="center">
   <img width="100%" src="./assets/snake.svg" alt="Animação do gráfico de contribuições">

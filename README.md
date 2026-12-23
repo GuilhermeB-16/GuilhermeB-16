@@ -18,7 +18,7 @@ Sou desenvolvedor back-end com foco em **Cloud e DevOps**. Gosto de entender o c
 ## 🛠️ Stack
 
 <p align="center">
-  <img width="100%" src="./assets/stack.svg" alt="Python, JavaScript, Node.js, PostgreSQL, AWS, Docker, Terraform e Git">
+  <img width="100%" src="stack.svg" alt="Python, JavaScript, Node.js, PostgreSQL, AWS, Docker, Terraform e Git">
 </p>
 
 ## 🐍 Minhas contribuições

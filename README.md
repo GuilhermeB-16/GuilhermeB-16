@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/header.svg" alt="Guilherme, desenvolvedor back-end júnior com foco em cloud e DevOps">
+  <img width="100%" src="header.svg" alt="Guilherme, desenvolvedor back-end júnior com foco em cloud e DevOps">
 </p>
 
 <p align="center">
